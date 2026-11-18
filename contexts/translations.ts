@@ -193,7 +193,7 @@ export const translations: Record<Language, Record<string, string>> = {
     // ── Awards Section (Sertifikasi & Pelatihan)
     'awards.label': 'SERTIFIKASI & PELATIHAN',
     'awards.title': 'Sertifikasi & Pelatihan',
-    'awards.sub': 'Sertifikat kompetensi apoteker, pelatihan QA/QC, CPKB dan CPOB, penghargaan kelulusan, dan pelatihan Microsoft Excel.',
+    'awards.sub': 'Sertifikat kompetensi dan STR apoteker, pelatihan QA/QC, CPKB dan CPOB, penghargaan kelulusan, dan pelatihan Microsoft Excel.',
     'awards.openDoc': 'Buka Sertifikat',
     'awards.issuer': 'Penerbit',
     'awards.viewOriginal': 'Lihat Dokumen Asli →',
@@ -222,6 +222,11 @@ export const translations: Record<Language, Record<string, string>> = {
     'award.5.cat': 'PELATIHAN',
     'award.5.date': '24 Oktober 2026',
     'award.5.desc': 'Menuntaskan pelatihan Microsoft Excel dengan total beban 3 jam pembelajaran yang mencakup dasar-dasar Microsoft Excel.',
+    'award.6.title': 'Surat Tanda Registrasi (STR) Apoteker',
+    'award.6.issuer': 'Konsil Kesehatan Indonesia',
+    'award.6.cat': 'REGISTRASI PROFESI',
+    'award.6.date': '13 November 2026',
+    'award.6.desc': 'Terdaftar secara resmi dengan kualifikasi Apoteker, lulusan Universitas Jenderal Achmad Yani (31 Agustus 2026).',
 
     // ── Academic Section (Proyek & Kepanitiaan)
     'academic.label': 'PROYEK & KEPANITIAAN',
@@ -508,7 +513,7 @@ export const translations: Record<Language, Record<string, string>> = {
     // ── Awards Section (Certifications & Training)
     'awards.label': 'CERTIFICATIONS & TRAINING',
     'awards.title': 'Certifications & Training',
-    'awards.sub': 'Pharmacist competency certificate, QA/QC, CPKB and CPOB training, graduation award, and Microsoft Excel training.',
+    'awards.sub': 'Pharmacist competency certificate and STR, QA/QC, CPKB and CPOB training, graduation award, and Microsoft Excel training.',
     'awards.openDoc': 'Open Certificate',
     'awards.issuer': 'Issuer',
     'awards.viewOriginal': 'View Original Document →',
@@ -537,6 +542,11 @@ export const translations: Record<Language, Record<string, string>> = {
     'award.5.cat': 'TRAINING',
     'award.5.date': '24 October 2026',
     'award.5.desc': 'Completed Microsoft Excel training with a total of 3 learning hours covering the basics of Microsoft Excel.',
+    'award.6.title': 'Pharmacist Registration Certificate (STR)',
+    'award.6.issuer': 'Indonesian Health Council (Konsil Kesehatan Indonesia)',
+    'award.6.cat': 'PROFESSIONAL REGISTRATION',
+    'award.6.date': '13 November 2026',
+    'award.6.desc': 'Officially registered with the qualification of Pharmacist, graduate of Universitas Jenderal Achmad Yani (31 August 2026).',
 
     // ── Academic Section (Projects & Committee)
     'academic.label': 'PROJECTS & COMMITTEE',

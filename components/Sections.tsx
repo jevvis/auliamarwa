@@ -966,14 +966,14 @@ export function AwardsSection() {
   const { t } = useLanguage()
   const [activeAwardIndex, setActiveAwardIndex] = useState(0)
 
-  const certificationsList = [1, 2, 3, 4, 5].map((n) => ({
+  const certificationsList = [1, 6, 2, 3, 4, 5].map((n) => ({
     id: n,
     title: t(`award.${n}.title`),
     issuer: t(`award.${n}.issuer`),
     year: t(`award.${n}.date`),
     category: t(`award.${n}.cat`),
     description: t(`award.${n}.desc`),
-    image: ['/projects/sertifikat-kompetensi.jpg', '/projects/sertifikat-qaqc.jpg', '/projects/sertifikat-cpkb.jpg', '/projects/sertifikat-penghargaan.jpg', '/projects/sertifikat-excel.jpg'][n - 1],
+    image: ['/projects/sertifikat-kompetensi.jpg', '/projects/sertifikat-qaqc.jpg', '/projects/sertifikat-cpkb.jpg', '/projects/sertifikat-penghargaan.jpg', '/projects/sertifikat-excel.jpg', '/projects/str-apoteker.jpg'][n - 1],
     fit: 'contain' as const, // sertifikat tampil utuh tanpa terpotong
   }))
 
