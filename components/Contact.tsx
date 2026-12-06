@@ -35,7 +35,7 @@ export default function Contact() {
     {
       id: '03',
       label: t('contact.location'),
-      value: 'Cimahi, Jawa Barat',
+      value: 'Jayapura, Papua',
       href: '#',
       isLink: false,
       icon: (
@@ -84,21 +84,8 @@ export default function Contact() {
 
             <div className="flex flex-wrap items-center gap-4">
               <a
-                href="/CV_AULIA_MARWA_ANDINI_ABIDIN.pdf"
-                download
-                className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[var(--foreground)] text-[var(--background)] text-sm font-bold tracking-wider hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all shadow-md"
-              >
-                {t('about.cv.link')}
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                  <polyline points="7 10 12 15 17 10" />
-                  <line x1="12" y1="15" x2="12" y2="3" />
-                </svg>
-              </a>
-
-              <a
                 href="mailto:auliamarwaandini22@gmail.com"
-                className="inline-flex items-center gap-2 px-6 py-4 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] text-sm font-semibold hover:border-[var(--muted)] hover:bg-[var(--foreground)]/5 transition-all"
+                className="inline-flex max-w-full items-center gap-2 px-5 sm:px-6 py-4 rounded-full [overflow-wrap:anywhere] border border-[var(--card-border)] bg-[var(--card-bg)] text-sm font-semibold hover:border-[var(--muted)] hover:bg-[var(--foreground)]/5 transition-all"
               >
                 auliamarwaandini22@gmail.com
               </a>
@@ -109,15 +96,15 @@ export default function Contact() {
           <div className="space-y-4">
             {contactChannels.map((item) => {
               const CardContent = (
-                <div className="relative p-5 sm:p-6 rounded-2xl bg-[var(--card-bg)] border border-[var(--card-border)] flex items-center gap-4 sm:gap-5 hover:border-emerald-500/40 hover:shadow-lg hover:scale-[1.01] transition-all duration-200 group">
-                  <div className="w-12 h-12 rounded-xl bg-[var(--background)] border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--foreground)] group-hover:text-emerald-500 group-hover:border-emerald-500/30 transition-colors shadow-sm">
+                <div className="relative p-4 sm:p-6 rounded-2xl bg-[var(--card-bg)] border border-[var(--card-border)] flex items-center gap-3 sm:gap-5 hover:border-emerald-500/40 hover:shadow-lg hover:scale-[1.01] transition-all duration-200 group">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[var(--background)] border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--foreground)] group-hover:text-emerald-500 group-hover:border-emerald-500/30 transition-colors shadow-sm">
                     {item.icon}
                   </div>
-                  <div className="flex-1 min-w-0 pr-8">
+                  <div className="flex-1 min-w-0 pr-3 sm:pr-8">
                     <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--muted)] mb-1 font-semibold">
                       {item.label}
                     </p>
-                    <p className="text-sm sm:text-base font-bold text-[var(--foreground)] truncate group-hover:text-emerald-500 transition-colors">
+                    <p className="text-[13px] sm:text-base font-bold text-[var(--foreground)] leading-snug [overflow-wrap:anywhere] group-hover:text-emerald-500 transition-colors">
                       {item.value}
                     </p>
                   </div>

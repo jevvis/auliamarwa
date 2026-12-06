@@ -161,7 +161,7 @@ export function SkillsSection() {
             </p>
             <div className="flex flex-wrap gap-2">
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13].map((n) => t(`skills.b.${n}`)).map(badge => (
-                <span key={badge} className="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-[10px] font-medium text-[var(--muted)] whitespace-nowrap">
+                <span key={badge} className="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-[10px] font-medium text-[var(--muted)] max-w-full leading-snug">
                   {badge}
                 </span>
               ))}
@@ -184,7 +184,7 @@ export function SkillsSection() {
             </p>
             <div className="flex flex-wrap gap-2">
               {[14, 15, 16, 17, 18, 19, 20].map((n) => t(`skills.b.${n}`)).map(badge => (
-                <span key={badge} className="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-[10px] font-medium text-[var(--muted)] whitespace-nowrap">
+                <span key={badge} className="px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-[10px] font-medium text-[var(--muted)] max-w-full leading-snug">
                   {badge}
                 </span>
               ))}
@@ -444,14 +444,8 @@ export function AboutSection() {
             </div>
 
             {/* Bio */}
-            <p className="text-[var(--muted)] text-sm md:text-base leading-loose mb-6 text-justify">
+            <p className="text-[var(--muted)] text-sm md:text-base leading-loose mb-12 text-justify">
               {t('about.bio1')}
-            </p>
-            <p className="text-[var(--muted)] text-sm md:text-base leading-loose mb-12">
-              {t('about.cv.prompt')}{' '}
-              <a href="/CV_AULIA_MARWA_ANDINI_ABIDIN.pdf" target="_blank" rel="noopener noreferrer" className="text-[var(--foreground)] font-semibold underline underline-offset-4 hover:opacity-80 transition-opacity">
-                {t('about.cv.link')}
-              </a>.
             </p>
 
             {/* Currently */}
@@ -966,14 +960,14 @@ export function AwardsSection() {
   const { t } = useLanguage()
   const [activeAwardIndex, setActiveAwardIndex] = useState(0)
 
-  const certificationsList = [1, 6, 2, 3, 4, 5].map((n) => ({
+  const certificationsList = [1, 7, 6, 4, 2, 3, 5].map((n) => ({
     id: n,
     title: t(`award.${n}.title`),
     issuer: t(`award.${n}.issuer`),
     year: t(`award.${n}.date`),
     category: t(`award.${n}.cat`),
     description: t(`award.${n}.desc`),
-    image: ['/projects/sertifikat-kompetensi.jpg', '/projects/sertifikat-qaqc.jpg', '/projects/sertifikat-cpkb.jpg', '/projects/sertifikat-penghargaan.jpg', '/projects/sertifikat-excel.jpg', '/projects/str-apoteker.jpg'][n - 1],
+    image: ['/projects/sertifikat-kompetensi.jpg', '/projects/sertifikat-qaqc.jpg', '/projects/sertifikat-cpkb.jpg', '/projects/sertifikat-penghargaan.jpg', '/projects/sertifikat-excel.jpg', '/projects/str-apoteker.jpg', '/projects/sertifikat-profesi.jpg'][n - 1],
     fit: 'contain' as const, // sertifikat tampil utuh tanpa terpotong
   }))
 

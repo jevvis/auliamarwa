@@ -125,7 +125,7 @@ export default function Navbar() {
           <a
             href="/#contact"
             onClick={(e) => handleNavClick(e, '/#contact')}
-            className="whitespace-nowrap px-3.5 sm:px-4 py-1.5 sm:py-2 text-[11px] sm:text-xs font-semibold tracking-wider rounded-full bg-[var(--foreground)] text-[var(--background)] hover:opacity-90 transition-opacity shadow-sm"
+            className="max-[379px]:hidden whitespace-nowrap px-3.5 sm:px-4 py-1.5 sm:py-2 text-[11px] sm:text-xs font-semibold tracking-wider rounded-full bg-[var(--foreground)] text-[var(--background)] hover:opacity-90 transition-opacity shadow-sm"
           >
             {t('nav.contact')}
           </a>
@@ -164,6 +164,13 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
+            <a
+              href="/#contact"
+              onClick={(e) => handleNavClick(e, '/#contact')}
+              className="min-[380px]:hidden block px-3 py-2 rounded-xl text-xs tracking-wider font-semibold text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--foreground)]/5 transition-colors"
+            >
+              {t('nav.contact')}
+            </a>
             <div className="pt-2 border-t border-[var(--card-border)] flex items-center gap-3 px-3 py-2">
               <span className="text-[10px] text-[var(--muted)] font-semibold tracking-widest uppercase">Bahasa / Language:</span>
               <button

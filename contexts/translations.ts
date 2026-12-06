@@ -39,8 +39,6 @@ export const translations: Record<Language, Record<string, string>> = {
     'about.ipk2': 'IPK S1',
     'about.year': 'Lulus Profesi',
     'about.bio1': 'Apoteker lulusan Universitas Jenderal Achmad Yani dengan pengalaman magang di industri kosmetik dan pelayanan kefarmasian, khususnya dalam pengembangan formulasi, pengujian stabilitas, evaluasi produk, riset pasar, serta analisis kompetitor. Memiliki pemahaman mengenai prinsip CPKB, CPOB, QA/QC, regulasi BPOM, dan pengembangan produk berdasarkan tren industri serta kebutuhan konsumen. Berkomitmen untuk berkontribusi dalam mendukung pengembangan produk, penerapan sistem mutu, dan identifikasi peluang bisnis guna meningkatkan kualitas produk serta daya saing perusahaan.',
-    'about.cv.prompt': 'Ingin tahu lebih lanjut?',
-    'about.cv.link': 'Download CV saya',
     'about.current.label': 'AREA KEAHLIAN',
     'about.current.1.title': 'Industri Kosmetik',
     'about.current.1.sub': 'Formulasi, Stabilitas & Regulasi BPOM',
@@ -193,7 +191,7 @@ export const translations: Record<Language, Record<string, string>> = {
     // ── Awards Section (Sertifikasi & Pelatihan)
     'awards.label': 'SERTIFIKASI & PELATIHAN',
     'awards.title': 'Sertifikasi & Pelatihan',
-    'awards.sub': 'Sertifikat kompetensi dan STR apoteker, pelatihan QA/QC, CPKB dan CPOB, penghargaan kelulusan, dan pelatihan Microsoft Excel.',
+    'awards.sub': 'Sertifikat profesi, sertifikat kompetensi, dan STR apoteker, pelatihan QA/QC, CPKB dan CPOB, penghargaan kelulusan, dan pelatihan Microsoft Excel.',
     'awards.openDoc': 'Buka Sertifikat',
     'awards.issuer': 'Penerbit',
     'awards.viewOriginal': 'Lihat Dokumen Asli →',
@@ -227,6 +225,11 @@ export const translations: Record<Language, Record<string, string>> = {
     'award.6.cat': 'REGISTRASI PROFESI',
     'award.6.date': '13 November 2026',
     'award.6.desc': 'Terdaftar secara resmi dengan kualifikasi Apoteker, lulusan Universitas Jenderal Achmad Yani (31 Agustus 2026).',
+    'award.7.title': 'Sertifikat Profesi Apoteker',
+    'award.7.issuer': 'Universitas Jenderal Achmad Yani (Yayasan Kartika Eka Paksi)',
+    'award.7.cat': 'SERTIFIKAT PROFESI',
+    'award.7.date': '31 Agustus 2026',
+    'award.7.desc': 'Dinyatakan memenuhi syarat dan lulus Uji Kompetensi Mahasiswa Program Profesi Apoteker Indonesia pada 31 Agustus 2026, dengan sebutan profesi Apoteker (apt.) yang berlaku seumur hidup.',
 
     // ── Academic Section (Proyek & Kepanitiaan)
     'academic.label': 'PROYEK & KEPANITIAAN',
@@ -359,8 +362,6 @@ export const translations: Record<Language, Record<string, string>> = {
     'about.ipk2': 'Bachelor GPA',
     'about.year': 'Graduated',
     'about.bio1': 'Pharmacist graduate of Universitas Jenderal Achmad Yani with internship experience in the cosmetics industry and pharmaceutical services, particularly in formulation development, stability testing, product evaluation, market research, and competitor analysis. Understands the principles of CPKB, CPOB, QA/QC, BPOM regulations, and product development based on industry trends and consumer needs. Committed to contributing to product development, the implementation of quality systems, and the identification of business opportunities to improve product quality and the company’s competitiveness.',
-    'about.cv.prompt': 'Want to know more?',
-    'about.cv.link': 'Download my CV',
     'about.current.label': 'AREAS OF EXPERTISE',
     'about.current.1.title': 'Cosmetics Industry',
     'about.current.1.sub': 'Formulation, Stability & BPOM Regulation',
@@ -513,7 +514,7 @@ export const translations: Record<Language, Record<string, string>> = {
     // ── Awards Section (Certifications & Training)
     'awards.label': 'CERTIFICATIONS & TRAINING',
     'awards.title': 'Certifications & Training',
-    'awards.sub': 'Pharmacist competency certificate and STR, QA/QC, CPKB and CPOB training, graduation award, and Microsoft Excel training.',
+    'awards.sub': 'Pharmacist profession certificate, competency certificate and STR, QA/QC, CPKB and CPOB training, graduation award, and Microsoft Excel training.',
     'awards.openDoc': 'Open Certificate',
     'awards.issuer': 'Issuer',
     'awards.viewOriginal': 'View Original Document →',
@@ -547,6 +548,11 @@ export const translations: Record<Language, Record<string, string>> = {
     'award.6.cat': 'PROFESSIONAL REGISTRATION',
     'award.6.date': '13 November 2026',
     'award.6.desc': 'Officially registered with the qualification of Pharmacist, graduate of Universitas Jenderal Achmad Yani (31 August 2026).',
+    'award.7.title': 'Certificate of Profession (Pharmacist)',
+    'award.7.issuer': 'Universitas Jenderal Achmad Yani (Kartika Eka Paksi Foundation)',
+    'award.7.cat': 'PROFESSION CERTIFICATE',
+    'award.7.date': '31 August 2026',
+    'award.7.desc': 'Fulfilled the requirements and passed the National Competency Examination for Indonesian Pharmacist Students on 31 August 2026, and was given the profession of Pharmacist (apt.), valid for life.',
 
     // ── Academic Section (Projects & Committee)
     'academic.label': 'PROJECTS & COMMITTEE',

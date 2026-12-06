@@ -49,6 +49,6 @@ ok('kunci dinamis work/skills/personal lengkap', lack.length === 0, lack.join(',
 
 // 7. data kontak sesuai CV
 const contact = read('components/Contact.tsx')
-ok('kontak sesuai CV (email, WhatsApp, lokasi, LinkedIn)', /auliamarwaandini22@gmail\.com/.test(contact) && /6281242686264/.test(contact) && /Cimahi, Jawa Barat/.test(contact) && /linkedin\.com\/in\/aulia-marwa-andini-abidin-23b9b53b8/.test(contact))
+ok('kontak sesuai CV (email, WhatsApp, lokasi (Jayapura, Papua), LinkedIn)', /auliamarwaandini22@gmail\.com/.test(contact) && /6281242686264/.test(contact) && /Jayapura, Papua/.test(contact) && /linkedin\.com\/in\/aulia-marwa-andini-abidin-23b9b53b8/.test(contact))
 console.log(bad ? 'GAGAL (' + bad + ')' : 'OK')
 process.exit(bad ? 1 : 0)
